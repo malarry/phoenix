@@ -1,0 +1,16 @@
+[package]
+name = "access_gate"
+version = "0.1.0"
+edition = "2021"
+build = "build.rs"
+
+[dependencies]
+endcord_sigscan = { git = "https://github.com/rootpoii/phoenix-gate.git", package = "endcord-sigscan" }
+
+[dependencies.windows]
+version = "0.58"
+features = [
+    "Win32_Foundation",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+]

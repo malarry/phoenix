@@ -1,0 +1,16 @@
+{
+  "locators": [],
+  "gates": [
+    {
+      "name": "client.access.page",
+      "in_file": "access_gate.rs"
+    },
+    {
+      "name": "client.access.read",
+      "via_stub": {
+        "caller": "client.access.page",
+        "max_size": 64
+      }
+    }
+  ]
+}

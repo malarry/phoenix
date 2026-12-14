@@ -1,0 +1,28 @@
+[package]
+name = "phoenix_gate"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "phoenix_gate_launcher"
+path = "src/bin/phoenix_gate_launcher.rs"
+
+[dependencies]
+access_gate = { path = "../access_gate" }
+anyhow = "1"
+
+[dependencies.windows]
+version = "0.58"
+features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_System_SystemServices",
+    "Win32_System_Threading",
+]
